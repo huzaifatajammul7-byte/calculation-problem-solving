@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin(); loadItems();">
+
+    <div class="container">
+
+        <h2>Store Calculator</h2>
+
+        <button onclick="logoutUser()">Logout</button>
+
+        <input id="itemName" placeholder="Item">
+        <input id="quantity" placeholder="Qty">
+        <input id="price" placeholder="Price">
+
+        <button onclick="addItem()">Add</button>
+        <button onclick="resetTable()">Reset</button>
+        <button onclick="printBill()">Print</button>
+        <button onclick="saveBill()">Save</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+        </table>
+
+        <h3>Total: Rs <span id="grandTotal">0</span></h3>
+
+    </div>
+
+    <script src="java.js"></script>
+
+</body>
+
+</html>
